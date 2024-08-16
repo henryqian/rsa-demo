@@ -4,25 +4,25 @@ const RSADiagram: React.FC = () => {
   return (
     <div className="relative w-full h-96 bg-gray-100 p-4">
       {/* Bob */}
-      <div className="absolute left-4 top-4 w-32 h-32 bg-blue-200 rounded-full flex items-center justify-center">
+      <div className="absolute left-4 top-12 w-36 h-36 bg-blue-200 rounded-full flex items-center justify-center">
         Bob
       </div>
       
       {/* Allen */}
-      <div className="absolute right-4 top-4 w-32 h-32 bg-green-200 rounded-full flex items-center justify-center">
+      <div className="absolute right-4 top-12 w-36 h-36 bg-green-200 rounded-full flex items-center justify-center">
         Allen
       </div>
       
       {/* Bob's keys */}
-      <div className="absolute left-4 bottom-4 w-32">
-        <div className="bg-blue-300 p-2 mb-2 text-center">Bob 公钥</div>
-        <div className="bg-blue-500 p-2 text-center text-white">Bob 私钥</div>
+      <div className="absolute left-4 bottom-4 w-40">
+        <div className="bg-blue-300 p-2 mb-2 text-center">Bob 公钥（公开）</div>
+        <div className="bg-blue-500 p-2 text-center text-white">Bob 私钥（保密）</div>
       </div>
       
       {/* Allen's keys */}
-      <div className="absolute right-4 bottom-4 w-32">
-        <div className="bg-green-300 p-2 mb-2 text-center">Allen 公钥</div>
-        <div className="bg-green-500 p-2 text-center text-white">Allen 私钥</div>
+      <div className="absolute right-4 bottom-4 w-40">
+        <div className="bg-green-300 p-2 mb-2 text-center">Allen 公钥（公开）</div>
+        <div className="bg-green-500 p-2 text-center text-white">Allen 私钥（保密）</div>
       </div>
       
       {/* Encryption process */}
@@ -53,8 +53,8 @@ const RSADiagram: React.FC = () => {
             <polygon points="0 0, 10 3.5, 0 7" fill="#000" />
           </marker>
         </defs>
-        <line x1="15%" y1="20%" x2="45%" y2="50%" stroke="#000" strokeWidth="2" markerEnd="url(#arrowhead)" />
-        <line x1="55%" y1="50%" x2="85%" y2="20%" stroke="#000" strokeWidth="2" markerEnd="url(#arrowhead)" />
+        <line x1="30%" y1="30%" x2="44%" y2="50%" stroke="#000" strokeWidth="2" markerEnd="url(#arrowhead)" />
+        <line x1="55%" y1="50%" x2="70%" y2="30%" stroke="#000" strokeWidth="2" markerEnd="url(#arrowhead)" />
       </svg>
     </div>
   );
