@@ -19,10 +19,6 @@ export default function Home() {
         <RSASecurityDiagram />
       </div>
       <div className="mb-8">
-        <h2 className="text-2xl font-bold mb-4">增强 RSA 安全性</h2>
-        <RSAEnhancedSecurity />
-      </div>      
-      <div className="mb-8">
         <h2 className="text-2xl font-bold mb-4">RSA 加密通信过程</h2>
         <RSADiagram />
       </div>
@@ -30,6 +26,11 @@ export default function Home() {
         <h2 className="text-2xl font-bold mb-4">RSA 加密通信演示</h2>
         <RSADemo />
       </div>
+      <div className="mb-8">
+        <h2 className="text-2xl font-bold mb-4">增强 RSA 安全性</h2>
+        <RSAEnhancedSecurity />
+      </div>      
+
     </main>
   );
 }
