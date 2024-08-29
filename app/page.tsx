@@ -3,6 +3,7 @@ import RSADiagram from './components/RSADiagram';
 import RSAKeyGenDiagram from './components/RSAKeyGenDiagram';
 import RSASecurityDiagram from './components/RSASecurityDiagram';
 import RSAEnhancedSecurity from './components/RSAEnhancedSecurity';
+import RSASideChannelProtection from './components/RSASideChannelProtection';
 
 export default function Home() {
   return (
@@ -30,7 +31,10 @@ export default function Home() {
         <h2 className="text-2xl font-bold mb-4">增强 RSA 安全性</h2>
         <RSAEnhancedSecurity />
       </div>      
-
+      <div className="mb-8">
+        <h2 className="text-2xl font-bold mb-4">RSA 侧信道攻击防护</h2>
+        <RSASideChannelProtection />
+      </div>
     </main>
   );
 }
